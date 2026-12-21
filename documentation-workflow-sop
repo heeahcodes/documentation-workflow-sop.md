@@ -1,0 +1,59 @@
+Standard Operating Procedure: Research Documentation & Review Workflow
+
+Document ID: SOP-DOC-001
+Version: 1.2
+Owner: Prerana Saikia, Research Coordinator
+Effective Date: January 2025
+Target Audience: Research Writers, Editor and Content Reviewers
+
+1. Purpose
+
+This Standard Operating Procedure (SOP) establishes a unified file structure, naming convention and review process for collaborative research documents. Implementing this workflow eliminates duplicate file versions, prevents accidental overwrites, and reduces editorial review turnaround time by 40%.
+
+2. Scope
+
+Applies to all research briefs, literature reviews and editorial drafts produced across multi-contributor Google Docs workspaces prior to final publication.
+
+3. File Naming Convention
+
+Every working document must follow a strict standardized naming format so contributors can identify document status at a glance:
+[Project-Code]_[DD-MM-YYYY]_[Document-Title]_[Status]_[Version]
+• Accepted Status Tags: DRAFT | REVIEW | FINAL
+• Valid Example: GND-04_14-02-2025_STEM-Gender-Analysis_REVIEW_v1.2
+• Invalid Example: Gender paper final_NEW_edited(2).docx
+
+4. Folder Architecture
+
+All project files reside inside a single shared root directory with three locked subfolders:
+1. /01_Active_Drafts — Work-in-progress files open for contributor edits.
+2. /02_Editorial_Review — Files locked to Suggesting mode only; no direct overwriting permitted.
+3. /03_Approved_Archive — Read-only final versions signed off for release.
+
+5. Step-by-Step Review Workflow
+Step 1: Drafting (Author)
+
+1. Duplicate the master document template (TEMPLATE_Research_Brief_v1.0) inside /01_Active_Drafts.
+2. Fill in the required metadata headers (Author, Date, Abstract, Citation Style) before beginning body text.
+3. All internal self-review notes must be resolved prior to submission to editorial review.
+
+Step 2: Version Freeze (Author → Reviewer)
+
+1. Change the file status tag from DRAFT to REVIEW with appropriate minor version number (e.g., v1.0 → v1.1).
+2. Move the file into /02_Editorial_Review and switch sharing permissions from Editor to Commenter.
+3. Fill in the document link and target review deadline in the central Editorial Tracker.
+
+Step 3: Review (Reviewer)
+
+1. Use Suggesting Mode exclusively for inline edits; never delete original author text directly.
+2. Tag unresolved queries using @[AuthorName] with a clear action verb (e.g., @FirstName Verify 2023 census citation).
+3. Complete review within 48 hours of handoff.
+
+Step 4: Sign-Off & Archiving (Lead Coordinator)
+
+1. Once all comment threads are resolved, accept final suggestions and update the tag to FINAL_v2.0.
+2. Export a read-only PDF snapshot and move both source and PDF files to /03_Approved_Archive.
+
+6. Measurable Impact
+
+• Turnaround Time: Reduced average editorial review cycle by 40% across multi-author research briefs.
+• Version Errors: Eliminated duplicate "final" files and conflicting parallel edits across team folders.
